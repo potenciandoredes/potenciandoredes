@@ -1,9 +1,12 @@
 # Potenciando tus redes sociales — Agencia creativa de marketing digital
 
-Sitio estático (un solo `index.html`) para publicar en GitHub Pages con el dominio **potenciandoredes.com**.
+Sitio estático (varias páginas HTML) para publicar en GitHub Pages con el dominio **potenciandoredes.com**.
 
 ## Archivos
-- `index.html`: el sitio completo (logo, estilos y formulario incluidos).
+- `index.html`: el sitio completo en una sola página (servicios, cómo trabajamos, sobre mí, preguntas y contacto).
+- `planes.html`: página aparte con los planes, el aviso de Cyber Month y los precios; se llega con el botón "Conocé nuestros planes".
+- `portfolio.html` y carpeta `portfolio/`: recorrido profesional, herramientas, feed corporativo y stories.
+- `links/index.html`: página de links (Instagram, mail y LinkedIn) a la que apunta el QR: potenciandoredes.com/links
 - `og-image.png`: imagen que se muestra al compartir el link en WhatsApp, LinkedIn y redes.
 - `CNAME`: indica el dominio personalizado. No lo borres.
 - `.nojekyll`: evita que GitHub procese el sitio con Jekyll.
